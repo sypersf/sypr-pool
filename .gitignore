@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries and objects
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+/test_tensor_pool
+/audio_alg_demo
+
+# OS / IDE metadata
+.DS_Store
+.vscode/
+.idea/
